@@ -1,15 +1,15 @@
 {
   "_run": {
-    "created_at": "2026-12-02T11:56:55Z",
+    "created_at": "2026-12-03T16:00:21Z",
     "problem_count": 0,
     "problems": []
   },
   "banque-misr": {
-    "checked_at": "2026-12-02T11:56:55Z",
-    "error": "https://banquemisr.com/Home/CAPITAL%20MARKETS/Exchange%20rates%20and%20currencies?sc_lang=en could not be reached (<urlopen error _ssl.c:1018: The handshake operation timed out>)",
-    "failures_in_a_row": 1,
-    "last_ok": "2026-12-01T04:05:34Z",
-    "ok": false,
-    "rows": 0
+    "checked_at": "2026-12-03T16:00:21Z",
+    "error": "",
+    "failures_in_a_row": 0,
+    "last_ok": "2026-12-03T16:00:21Z",
+    "ok": true,
+    "rows": 13
   }
 }
