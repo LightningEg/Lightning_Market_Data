@@ -1,14 +1,28 @@
 {
   "_run": {
-    "created_at": "2026-12-23T11:44:28Z",
-    "problem_count": 0,
-    "problems": []
+    "created_at": "2026-12-23T19:40:32Z",
+    "problem_count": 13,
+    "problems": [
+      "banque-misr: AED/EGP 2026-12-23 would change a published 14.660368 to 14.668532; kept (corrections go through corrections.csv)",
+      "banque-misr: AUD/EGP 2026-12-23 would change a published 35.002085 to 35.021578; kept (corrections go through corrections.csv)",
+      "banque-misr: CAD/EGP 2026-12-23 would change a published 37.512728 to 37.533620; kept (corrections go through corrections.csv)",
+      "banque-misr: CHF/EGP 2026-12-23 would change a published 62.234516 to 62.269174; kept (corrections go through corrections.csv)",
+      "banque-misr: CNY/EGP 2026-12-23 would change a published 8.027667 to 8.032137; kept (corrections go through corrections.csv)",
+      "banque-misr: DKK/EGP 2026-12-23 would change a published 7.701903 to 7.706192; kept (corrections go through corrections.csv)",
+      "banque-misr: EUR/EGP 2026-12-23 would change a published 57.65452 to 57.686628; kept (corrections go through corrections.csv)",
+      "banque-misr: GBP/EGP 2026-12-23 would change a published 68.837907 to 68.873550; kept (corrections go through corrections.csv)",
+      "banque-misr: JOD/EGP 2026-12-23 would change a published 75.794583 to 75.836792; kept (corrections go through corrections.csv)",
+      "banque-misr: QAR/EGP 2026-12-23 would change a published 14.370432 to 14.378434; kept (corrections go through corrections.csv)",
+      "banque-misr: SAR/EGP 2026-12-23 would change a published 14.316788 to 14.324760; kept (corrections go through corrections.csv)",
+      "banque-misr: SEK/EGP 2026-12-23 would change a published 5.118384 to 5.121234; kept (corrections go through corrections.csv)",
+      "banque-misr: USD/EGP 2026-12-23 would change a published 53.87 to 53.900000; kept (corrections go through corrections.csv)"
+    ]
   },
   "banque-misr": {
-    "checked_at": "2026-12-23T11:44:28Z",
+    "checked_at": "2026-12-23T19:40:32Z",
     "error": "",
     "failures_in_a_row": 0,
-    "last_ok": "2026-12-23T11:44:28Z",
+    "last_ok": "2026-12-23T19:40:32Z",
     "ok": true,
     "rows": 13
   }
