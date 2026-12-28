@@ -1,5 +1,5 @@
 {
-  "created_at": "2026-12-27T18:33:08Z",
+  "created_at": "2026-12-28T23:29:12Z",
   "files": {
     "daily/2026-10.csv": {
       "bytes": 1121,
@@ -16,27 +16,27 @@
       "sha256": "324b61a30bee065ca1fa85ed45bfa8d05b74b483ad8a7399af9b4c359a8bc093"
     },
     "daily/2026-12.csv": {
-      "bytes": 1486,
+      "bytes": 1853,
       "first_date": "2026-12-03",
-      "last_date": "2026-12-27",
-      "rows": 52,
-      "sha256": "7307fabef8b7fe3d31d0d386450603ca04e03d2e618ca705f7736e4f44289e32"
+      "last_date": "2026-12-28",
+      "rows": 65,
+      "sha256": "416812833e2d832ed50d258a0ff5eea38fc76b4b1b7f74211138bf2e34f6abed"
     },
     "health.json": {
       "bytes": 285,
-      "sha256": "05c4deb6fcf31feb4fa4d8e7366bca4582acdc81b06066aa7cc8358fe928012c"
+      "sha256": "96e9ee0f9dae8a1457485b83b9c68f153aef1ed465c815ce6bdac5f83a04f550"
     },
     "instruments.csv": {
       "bytes": 1264,
       "rows": 13,
-      "sha256": "d08091dbaf2203ebfc38bf9e2e6ea21a55cf6d9692278fc01c0de93b8df4b1cb"
+      "sha256": "5dc484b2c64c352ebbabad27dd27493087120851864812bc3f40ba1693422092"
     },
     "monthly/2026.csv": {
       "bytes": 1117,
       "first_date": "2026-10-11",
-      "last_date": "2026-12-27",
+      "last_date": "2026-12-28",
       "rows": 39,
-      "sha256": "2c59ed2b844e6bf5d5dfca4fb68f3090af7c4122c3134c4d1b4922246b6d17f0"
+      "sha256": "c1babf5ebe9aefb8fc6a660b54ec6cc41be84fca1fade60f4eb5fee17aac01fe"
     }
   },
   "pack": "fx",

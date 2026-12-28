@@ -1,12 +1,12 @@
 {
-  "created_at": "2026-12-27T18:33:08Z",
+  "created_at": "2026-12-28T23:29:12Z",
   "packs": {
     "fx": {
-      "bytes": 11918,
+      "bytes": 12285,
       "covers": "Banque Misr's transfer-rate midpoints, in pounds",
-      "created_at": "2026-12-27T18:33:08Z",
+      "created_at": "2026-12-28T23:29:12Z",
       "instruments": 13,
-      "last_date": "2026-12-27",
+      "last_date": "2026-12-28",
       "name": "Exchange rates",
       "source": "Banque Misr (banquemisr.com; transfer buy/sell midpoint)",
       "venues": []
